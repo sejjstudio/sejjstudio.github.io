@@ -1,2 +1,2 @@
 # sejjstudio.github.io
-Official website of SEJJ STUDIO
+Independent Game & Creative Studio
